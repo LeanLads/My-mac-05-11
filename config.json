@@ -1,0 +1,29 @@
+{
+  "automation": {
+    "enabled": true,
+    "schedule": "0 0 * * *",
+    "max_retries": 3,
+    "timeout_seconds": 300
+  },
+  "claude": {
+    "model": "claude-3-5-sonnet-20241022",
+    "max_tokens": 4096,
+    "temperature": 0.7
+  },
+  "content_generation": {
+    "topics": [
+      "AI automation",
+      "Cloud infrastructure",
+      "Developer tools"
+    ],
+    "output_formats": ["markdown", "json"],
+    "batch_size": 5
+  },
+  "conversation_flow": {
+    "turn_1": "Generate initial content outline",
+    "turn_2": "Expand with detailed sections",
+    "turn_3": "Add examples and code snippets",
+    "turn_4": "Review and improve quality",
+    "turn_5": "Final polish and formatting"
+  }
+}

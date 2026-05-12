@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated content
+generated_content/
+output/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
